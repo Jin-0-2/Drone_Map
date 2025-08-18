@@ -1,0 +1,32 @@
+{
+  "서울": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=60&ny=127 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "부산": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=98&ny=76 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "대구": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=89&ny=90 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "광주": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=58&ny=74 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "대전": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=67&ny=100 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "울산": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=102&ny=84 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "인천": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=55&ny=124 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "강릉": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=92&ny=131 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "전주": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=63&ny=89 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  },
+  "제주": {
+    "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=iV7vwyAPRTqe78MgD-U6_Q&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20250529&base_time=0500&nx=52&ny=38 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_ILLEGAL_PARAMETER] sslv3 alert illegal parameter (_ssl.c:1028)')))"
+  }
+}

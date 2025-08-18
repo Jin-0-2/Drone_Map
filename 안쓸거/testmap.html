@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>드론 운용 판단 테스트</title>
+  <style>
+    body { font-family: sans-serif; max-width: 500px; margin: 30px auto; }
+    input, button { padding: 8px; margin-top: 8px; width: 100%; }
+    #result { margin-top: 20px; white-space: pre-line; border: 1px solid #ccc; padding: 12px; }
+  </style>
+</head>
+<body>
+ <div id="vmap" style="width:100%;height:370px;left:0px;top:0px"></div>
+ 
+ <script type="text/javascript">
+  vw.ol3.MapOptions = {
+      basemapType: vw.ol3.BasemapType.GRAPHIC
+    , controlDensity: vw.ol3.DensityType.EMPTY
+    , interactionDensity: vw.ol3.DensityType.BASIC
+    , controlsAutoArrange: true
+    , homePosition: vw.ol3.CameraPosition
+    , initPosition: vw.ol3.CameraPosition
+   };
+     
+  vmap = new vw.ol3.Map("vmap",  vw.ol3.MapOptions);
+ </script>
+
+</html>
